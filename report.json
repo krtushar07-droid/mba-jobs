@@ -6,16 +6,13 @@
   "Amazon",
   "American Express",
   "Asian Paints",
-  "Bain & Company",
   "Bajaj Finance",
   "Barclays",
   "Berger Paints",
-  "Bharti Airtel",
   "Bosch",
   "Boston Consulting Group",
   "CRED",
   "Cipla",
-  "Cisco",
   "Coca-Cola",
   "Colgate-Palmolive",
   "Cummins",
@@ -31,6 +28,7 @@
   "Hindustan Unilever",
   "IBM",
   "ICICI Bank",
+  "ITC",
   "KPMG",
   "Kotak Mahindra Bank",
   "Larsen & Toubro",
@@ -39,7 +37,6 @@
   "Maruti Suzuki",
   "McKinsey & Company",
   "Meesho",
-  "Microsoft",
   "Mondelez",
   "Morgan Stanley",
   "Myntra",
@@ -61,12 +58,12 @@
   "Whirlpool"
  ],
  "missing": [
+  "Bain & Company",
   "Kearney",
   "Oliver Wyman",
   "ZS Associates",
   "Arthur D. Little",
   "Nestle India",
-  "ITC",
   "Dabur",
   "Marico",
   "Godrej Consumer Products",
@@ -79,6 +76,7 @@
   "JPMorgan Chase",
   "ICICI Prudential Life",
   "Flipkart",
+  "Microsoft",
   "Zomato",
   "Ola",
   "Uber",
@@ -86,6 +84,7 @@
   "Zepto",
   "Adobe",
   "SAP",
+  "Cisco",
   "Tata Motors",
   "Hero MotoCorp",
   "Bajaj Auto",
@@ -101,12 +100,13 @@
   "Samsung",
   "LG Electronics",
   "Sun Pharma",
-  "Apollo Hospitals"
+  "Apollo Hospitals",
+  "Bharti Airtel"
  ],
  "by_source": {
   "company": 170,
-  "adzuna": 528,
-  "jobspy": 69
+  "adzuna": 564,
+  "jobspy": 78
  },
  "errors": []
 }
