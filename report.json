@@ -6,6 +6,7 @@
   "Amazon",
   "American Express",
   "Asian Paints",
+  "Bain & Company",
   "Bajaj Finance",
   "Barclays",
   "Berger Paints",
@@ -28,7 +29,6 @@
   "Hindustan Unilever",
   "IBM",
   "ICICI Bank",
-  "ITC",
   "KPMG",
   "Kotak Mahindra Bank",
   "Larsen & Toubro",
@@ -40,7 +40,6 @@
   "Mondelez",
   "Morgan Stanley",
   "Myntra",
-  "Oracle",
   "Paytm",
   "PepsiCo",
   "Philips",
@@ -58,12 +57,12 @@
   "Whirlpool"
  ],
  "missing": [
-  "Bain & Company",
   "Kearney",
   "Oliver Wyman",
   "ZS Associates",
   "Arthur D. Little",
   "Nestle India",
+  "ITC",
   "Dabur",
   "Marico",
   "Godrej Consumer Products",
@@ -83,6 +82,7 @@
   "Nykaa",
   "Zepto",
   "Adobe",
+  "Oracle",
   "SAP",
   "Cisco",
   "Tata Motors",
@@ -104,9 +104,9 @@
   "Bharti Airtel"
  ],
  "by_source": {
-  "company": 170,
-  "adzuna": 564,
-  "jobspy": 78
+  "company": 162,
+  "adzuna": 574,
+  "jobspy": 41
  },
  "errors": []
 }
