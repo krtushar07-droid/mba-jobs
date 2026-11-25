@@ -3,6 +3,7 @@
   "Accenture",
   "Aditya Birla Capital",
   "Aditya Birla Group",
+  "Adobe",
   "Amazon",
   "American Express",
   "Asian Paints",
@@ -29,6 +30,7 @@
   "Hindustan Unilever",
   "IBM",
   "ICICI Bank",
+  "JPMorgan Chase",
   "KPMG",
   "Kotak Mahindra Bank",
   "Larsen & Toubro",
@@ -48,7 +50,6 @@
   "PwC",
   "Razorpay",
   "Reckitt",
-  "Salesforce",
   "Schneider Electric",
   "Siemens",
   "Standard Chartered",
@@ -72,7 +73,6 @@
   "Axis Bank",
   "State Bank of India",
   "Citi",
-  "JPMorgan Chase",
   "ICICI Prudential Life",
   "Flipkart",
   "Microsoft",
@@ -81,9 +81,9 @@
   "Uber",
   "Nykaa",
   "Zepto",
-  "Adobe",
   "Oracle",
   "SAP",
+  "Salesforce",
   "Cisco",
   "Tata Motors",
   "Hero MotoCorp",
@@ -105,8 +105,8 @@
  ],
  "by_source": {
   "company": 162,
-  "adzuna": 574,
-  "jobspy": 41
+  "adzuna": 590,
+  "jobspy": 46
  },
  "errors": []
 }
