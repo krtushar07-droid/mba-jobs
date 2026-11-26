@@ -15,6 +15,7 @@
   "Boston Consulting Group",
   "CRED",
   "Cipla",
+  "Cisco",
   "Coca-Cola",
   "Colgate-Palmolive",
   "Cummins",
@@ -50,11 +51,13 @@
   "PwC",
   "Razorpay",
   "Reckitt",
+  "Salesforce",
   "Schneider Electric",
   "Siemens",
   "Standard Chartered",
   "Swiggy",
   "Tata Steel",
+  "Uber",
   "Whirlpool"
  ],
  "missing": [
@@ -78,13 +81,10 @@
   "Microsoft",
   "Zomato",
   "Ola",
-  "Uber",
   "Nykaa",
   "Zepto",
   "Oracle",
   "SAP",
-  "Salesforce",
-  "Cisco",
   "Tata Motors",
   "Hero MotoCorp",
   "Bajaj Auto",
@@ -104,9 +104,9 @@
   "Bharti Airtel"
  ],
  "by_source": {
-  "company": 162,
-  "adzuna": 590,
-  "jobspy": 46
+  "company": 163,
+  "adzuna": 553,
+  "jobspy": 43
  },
  "errors": []
 }
