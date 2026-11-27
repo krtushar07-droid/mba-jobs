@@ -11,11 +11,11 @@
   "Bajaj Finance",
   "Barclays",
   "Berger Paints",
+  "Bharti Airtel",
   "Bosch",
   "Boston Consulting Group",
   "CRED",
   "Cipla",
-  "Cisco",
   "Coca-Cola",
   "Colgate-Palmolive",
   "Cummins",
@@ -25,7 +25,6 @@
   "EY",
   "Goldman Sachs",
   "Google",
-  "HDFC Life",
   "HSBC",
   "Havells",
   "Hindustan Unilever",
@@ -57,7 +56,6 @@
   "Standard Chartered",
   "Swiggy",
   "Tata Steel",
-  "Uber",
   "Whirlpool"
  ],
  "missing": [
@@ -76,15 +74,18 @@
   "Axis Bank",
   "State Bank of India",
   "Citi",
+  "HDFC Life",
   "ICICI Prudential Life",
   "Flipkart",
   "Microsoft",
   "Zomato",
   "Ola",
+  "Uber",
   "Nykaa",
   "Zepto",
   "Oracle",
   "SAP",
+  "Cisco",
   "Tata Motors",
   "Hero MotoCorp",
   "Bajaj Auto",
@@ -100,13 +101,12 @@
   "Samsung",
   "LG Electronics",
   "Sun Pharma",
-  "Apollo Hospitals",
-  "Bharti Airtel"
+  "Apollo Hospitals"
  ],
  "by_source": {
-  "company": 163,
-  "adzuna": 553,
-  "jobspy": 43
+  "company": 178,
+  "adzuna": 565,
+  "jobspy": 44
  },
  "errors": []
 }
