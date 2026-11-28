@@ -42,6 +42,7 @@
   "Mondelez",
   "Morgan Stanley",
   "Myntra",
+  "Oracle",
   "Paytm",
   "PepsiCo",
   "Philips",
@@ -56,6 +57,7 @@
   "Standard Chartered",
   "Swiggy",
   "Tata Steel",
+  "Uber",
   "Whirlpool"
  ],
  "missing": [
@@ -80,10 +82,8 @@
   "Microsoft",
   "Zomato",
   "Ola",
-  "Uber",
   "Nykaa",
   "Zepto",
-  "Oracle",
   "SAP",
   "Cisco",
   "Tata Motors",
@@ -105,8 +105,8 @@
  ],
  "by_source": {
   "company": 178,
-  "adzuna": 565,
-  "jobspy": 44
+  "adzuna": 559,
+  "jobspy": 40
  },
  "errors": []
 }
