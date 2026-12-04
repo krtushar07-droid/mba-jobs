@@ -23,7 +23,6 @@
   "Dr. Reddy's",
   "EY",
   "Goldman Sachs",
-  "Google",
   "HSBC",
   "Havells",
   "Hindustan Unilever",
@@ -51,6 +50,7 @@
   "PwC",
   "Razorpay",
   "Reckitt",
+  "SAP",
   "Schneider Electric",
   "Siemens",
   "Standard Chartered",
@@ -80,12 +80,12 @@
   "HDFC Life",
   "ICICI Prudential Life",
   "Flipkart",
+  "Google",
   "Zomato",
   "Ola",
   "Uber",
   "Nykaa",
   "Zepto",
-  "SAP",
   "Salesforce",
   "Tata Motors",
   "Maruti Suzuki",
@@ -104,9 +104,9 @@
   "Bharti Airtel"
  ],
  "by_source": {
-  "company": 173,
-  "adzuna": 645,
-  "jobspy": 39
+  "company": 169,
+  "adzuna": 647,
+  "jobspy": 35
  },
  "errors": []
 }
