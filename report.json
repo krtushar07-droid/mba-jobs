@@ -3,12 +3,13 @@
   "Accenture",
   "Aditya Birla Capital",
   "Aditya Birla Group",
-  "Adobe",
   "Amazon",
   "American Express",
+  "Asian Paints",
   "Bain & Company",
   "Bajaj Finance",
   "Barclays",
+  "Berger Paints",
   "Bosch",
   "CRED",
   "Cipla",
@@ -29,7 +30,6 @@
   "ICICI Bank",
   "JPMorgan Chase",
   "JSW",
-  "KPMG",
   "Kotak Mahindra Bank",
   "Larsen & Toubro",
   "Lupin",
@@ -48,6 +48,7 @@
   "PwC",
   "Razorpay",
   "Reckitt",
+  "Salesforce",
   "Samsung",
   "Schneider Electric",
   "Siemens",
@@ -61,6 +62,7 @@
  "missing": [
   "McKinsey & Company",
   "Boston Consulting Group",
+  "KPMG",
   "Kearney",
   "ZS Associates",
   "Arthur D. Little",
@@ -83,8 +85,8 @@
   "Ola",
   "Nykaa",
   "Zepto",
+  "Adobe",
   "SAP",
-  "Salesforce",
   "Tata Motors",
   "Maruti Suzuki",
   "Hero MotoCorp",
@@ -95,8 +97,6 @@
   "Adani Group",
   "Hindalco",
   "UltraTech Cement",
-  "Asian Paints",
-  "Berger Paints",
   "Pidilite",
   "Titan",
   "LG Electronics",
@@ -105,14 +105,8 @@
  ],
  "by_source": {
   "company": 169,
-  "adzuna": 620,
+  "adzuna": 603,
   "jobspy": 37
  },
- "errors": [
-  "adzuna failed: UltraTech Cement",
-  "adzuna failed: Asian Paints",
-  "adzuna failed: Berger Paints",
-  "adzuna failed: Pidilite",
-  "adzuna failed: Whirlpool"
- ]
+ "errors": []
 }
