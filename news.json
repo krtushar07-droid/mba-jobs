@@ -1,203 +1,266 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
-   "title": "What will it take to build a sustainable FPO ecosystem for the future",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/what-will-it-take-to-build-a-sustainable-fpo-ecosystem-for-the-future/article71780854.ece",
-   "date": "2026-12-06T09:21:47+05:30",
-   "summary": "FPOs need to build expertise, scale and competitiveness around a few identified commodities, supported by continuous handholding, professional management, patient capital and dependable market linkages",
-   "image": "https://bl-i.thgim.com/public/incoming/dlph89/article71783068.ece/alternates/LANDSCAPE_1200/_NGP7332.jpg"
-  },
-  {
-   "title": "Mumbai Airport to study phased terminal 1 redevelopment after CM’s intervention",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/logistics//article71781028.ece",
-   "date": "2026-12-06T09:12:51+05:30",
-   "summary": "The outcome will determine whether passenger convenience and safety can be preserved while the airport pursues a long-term upgrade",
-   "image": "https://bl-i.thgim.com/public/incoming/owy4wt/article71781435.ece/alternates/LANDSCAPE_1200/20261204057L_EL5rJWA.jpg"
-  },
-  {
-   "title": "Elon Musk asks X users to use X Money, says service is ‘post-quantum’ ready amid NSA’s advisory | Details",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/news/elon-musk-asks-x-users-to-use-x-money-says-service-is-post-quantum-ready-amid-nsa-s-advisory-details-11796527796066.html",
-   "date": "2026-12-06T09:11:48+05:30",
-   "summary": "Elon Musk has praised X Money's security after the payment service claimed post-quantum readiness, as the NSA warns of emerging threats to conventional encryption from advances in AI and quantum computing.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/Elon_Musk_X_money_1796528337658_Ew4g_1796528337815_sbGO_2ac1b8e2-ff9c-4ba7-9836-f377c9f1cb94_n2lC.jpg"
-  },
-  {
-   "title": "Indian govt should pass law to utilise 25% of CSR spending in agriculture, says IDH official",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-govt-should-pass-law-to-utilise-25-of-csr-spending-in-agriculture-says-idh-official/article71780641.ece",
-   "date": "2026-12-06T09:06:04+05:30",
-   "summary": "With the country emerging as the world’s third-largest economy, philanthropic funds are no longer available, says its country director for India Jagjeet Singh Kandal",
-   "image": "https://bl-i.thgim.com/public/economy/agri-business/dudese/article71780693.ece/alternates/LANDSCAPE_1200/IDH.jpg"
-  },
-  {
-   "title": "Food safety must become predictive; reactive is too late",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/food-safety-must-become-predictive-reactive-is-too-late/article71780782.ece",
-   "date": "2026-12-06T09:04:47+05:30",
-   "summary": "Every lab report is a dated record of something that has already happened",
-   "image": "https://bl-i.thgim.com/public/todays-paper/tp-agri-biz-and-commodity/90pg4o/article71497240.ece/alternates/LANDSCAPE_1200/EU-detects-geneGD6GIIS3M.4.jpg.jpg"
-  },
-  {
-   "title": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html",
-   "date": "2026-12-06T08:11:56+05:30",
-   "summary": "In total, under the filing's assumed December 31, 2026 closing, the company expects Wolfe Herd's exit — including severance, stock, and healthcare — to cost roughly $5.7 million, a report claimed.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/Screenshot_2026-12-06_080213_1796524368716_Osto_1796524374690_kzYw_7830e09d-231b-4ef7-96e6-2147103663fd_WgDt.png"
-  },
-  {
-   "title": "Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/news/skilled-tradespeople-vs-engineers-spacex-president-says-specialised-workers-earning-more-as-us-faces-labour-shortage-11796523757681.html",
-   "date": "2026-12-06T08:06:59+05:30",
-   "summary": "As companies struggle to find skilled tradespeople, SpaceX President Gwynne Shotwell says welders and other specialised workers are earning more than entry-level engineers, highlighting a growing labour shortage in the US.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/SpaceX_Labour_Shortage_engineers_welders-Ai-image_1796524392200_ncwB_1796524392326_F1vE_30ebba85-b280-4790-8c34-1b84b2da0d1f_zSXx.jpg"
-  },
-  {
-   "title": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
+   "title": "H.G. Infra shares jump 12% after emerging as L-1 bidder for M.P. project, stock up 9% in one week | What lies ahead?",
    "source": "Mint",
    "category": "Markets",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
-   "date": "2026-12-06T07:30:26+05:30",
-   "summary": "Gold Price Today, 6 December 2026: The MCX gold rate today in India is ₹1,30,159 per 10 gm, around ₹11,000 above the 15-month low of ₹1,19,110",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/Gold_Rate_Today_Gold_Price_Today_Silver_Rate_today_1796492540825_0gFw_1796492540960_GLqh_76ec3593-dede-4214-9e37-a553c92ae6ee_iXQu.png"
+   "url": "https://www.livemint.com/market/stock-market-news/hg-infra-shares-jump-12-after-emerging-as-l-1-bidder-for-m-p-project-stock-up-9-in-one-week-what-lies-ahead-11796616972117.html",
+   "date": "2026-12-07T10:17:44+05:30",
+   "summary": "H.G. Infra shares rose over 12% after the company emerged as the lowest bidder for a Madhya Pradesh power transmission project worth annual charges of ₹154.69 crore. The company also completed a ₹302.70 crore subsidiary stake sale. Q2 profit rose, while first-half revenue and profit declined.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/HG_Infra_Shares_Rise_Today_1796618631247_J5e6_1796618638058_ImDY_e4c33ad0-23c9-4604-872e-d029ad2508b7_Dc3e.png"
   },
   {
-   "title": "Best 3 stocks to buy under ₹100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss",
+   "title": "Nifty IT index jumps 3% today | LTM, Tech Mahindra, TCS among top gainers - Which IT stock to buy? Experts' views",
    "source": "Mint",
    "category": "Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html",
-   "date": "2026-12-06T06:30:24+05:30",
-   "summary": "Stock market prediction: The immediate support for the Nifty 50 index is at 62,500–63,000, says Sumeet Bagadia of Choice Broking",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/Stocks_to_buy_Sumeet_Bagadia_Stock_Recommendations_1796479151359_aded_1796479151515_PhGj_2c22fb39-9350-476b-8092-150b9c290c44_BOw9.png"
+   "url": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-3-today-ltm-tech-mahindra-tcs-among-top-gainers-which-it-stock-to-buy-experts-views-11796616425855.html",
+   "date": "2026-12-07T10:07:53+05:30",
+   "summary": "IT stocks today: The Nifty IT index climbed nearly 3% to 34,033, supported by strong buying across IT stocks. Mid-cap IT company LTM led the gains, with its shares surging as much as 6.47% to ₹4,536.30.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/IT_stocks_to_buy_today_1796618202202_mOgY_1796618202350_3SE3_e26235d4-1099-4c63-a825-0ed97c992769_cIQ5.png"
   },
   {
-   "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-   "source": "Mint",
-   "category": "Markets",
-   "url": "https://www.livemint.com/market/chinas-top-fund-managers-pivot-beyond-ai-after-painful-reversal-11796518629664.html",
-   "date": "2026-12-06T06:27:09+05:30",
-   "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
-   "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_2_1733466021722_1733466033367.jpg"
-  },
-  {
-   "title": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/sherritt-gets-c-50-million-lifeline-to-survive-cuba-sanctions-11796499381573.html",
-   "date": "2026-12-06T01:06:21+05:30",
-   "summary": "Sherritt International Corp. struck a deal with creditors for C$50 million ($35 million) in emergency financing as the troubled Canadian nickel and cobalt producer battles a liquidity crisis worsened by US sanctions on Cuba.",
-   "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/company_1_1733464951182_1733464958176.png"
-  },
-  {
-   "title": "Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/news/microsofts-voluntary-buyout-offer-deadline-nears-end-for-us-employees-what-are-financial-benefits-who-is-eligible-11796488047464.html",
-   "date": "2026-12-05T23:57:13+05:30",
-   "summary": "Microsoft’s voluntary exit offer lets eligible employees in India, the US, UK and Canada leave with financial support and career-transition services. The potential pool is about 60,000, not confirmed job cuts. Deadlines are December 1 outside the US and December 9 in the US.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/Microsoft_1796493052059_Znfg_1796493057620_ujgI_0ef1dc19-5e6c-4299-b224-c65b4e0b215c_lb5v.png"
-  },
-  {
-   "title": "India has been a great story for the last few years: Coca-Cola Global CFO",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/india-has-been-a-great-story-for-the-last-few-years-coca-cola-global-cfo/article71781276.ece",
-   "date": "2026-12-05T21:30:55+05:30",
-   "summary": "Coca-Cola Global President and CFO John Murphy says proposed HCCH IPO is ‘underway and in progress’",
-   "image": "https://bl-i.thgim.com/public/incoming/wid59/article71781694.ece/alternates/LANDSCAPE_1200/IMG_John_Murphy_Presiden_2_1_SODTS6H4.jpg"
-  },
-  {
-   "title": "Rapido pilots auto shuttle service as it looks to deepen urban mobility play",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/rapido-pilots-auto-shuttle-service-as-it-looks-to-deepen-urban-mobility-play/article71781256.ece",
-   "date": "2026-12-05T21:13:39+05:30",
-   "summary": "This initiative signals Rapido’s broader strategy to capture a larger share of everyday urban mobility",
-   "image": "https://bl-i.thgim.com/public/incoming/1fny1n/article71781621.ece/alternates/LANDSCAPE_1200/_DSC8862.jpg"
-  },
-  {
-   "title": "Government taking measures to address inflation issue, says FM Sitharaman",
+   "title": "Auto dealers ‘cautious’ on December sales due to high base, RBI repo rate hike",
    "source": "BusinessLine",
    "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/government-taking-measures-to-address-inflation-issue-says-fm-sitharaman/article71781221.ece",
-   "date": "2026-12-05T21:08:58+05:30",
-   "summary": "Retail inflation breached the RBI’s tolerance limit of 6 per cent in October and touched 6.09 per cent",
-   "image": "https://bl-i.thgim.com/public/incoming/b36u0t/article71781333.ece/alternates/LANDSCAPE_1200/20261023042L.jpg"
+   "url": "https://www.thehindubusinessline.com/economy/auto-dealers-cautious-on-december-sales-due-to-high-base-rbi-repo-rate-hike/article71785746.ece",
+   "date": "2026-12-07T10:07:46+05:30",
+   "summary": "On monthly retail sales passenger vehicles and two-wheelers recorded best-ever November, mainly led by rural sales",
+   "image": "https://bl-i.thgim.com/public/incoming/h430ly/article71785786.ece/alternates/LANDSCAPE_1200/2025-12-11T084506Z_1416735615_RC2B4FAFF69X_RTRMADP_3_MEXICO-TARIFFS-INDIA-AUTOS.JPG"
   },
   {
-   "title": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
+   "title": "India supertanker among vessels attacked off UAE over the weekend",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece",
+   "date": "2026-12-07T10:00:16+05:30",
+   "summary": "All 33 Indian crew members on board the ‌tanker were safe and accounted for with no injuries",
+   "image": "https://bl-i.thgim.com/public/incoming/p10d2p/article71785762.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_BusinessLine_ULR1QFK14_R1290854631_1_882.jpg"
+  },
+  {
+   "title": "Polyhose India explores minority stake sale to raise up to $150 million",
    "source": "Mint",
-   "category": "Markets",
-   "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html",
-   "date": "2026-12-05T20:58:35+05:30",
-   "summary": "Gold and silver extended their recovery from 15-month lows, supported by safe-haven demand and weak US jobs data. With gold near $3,793 an ounce and silver at $46.24, investors await the Fed's December 8-9 policy decision and US inflation data for cues on the rally's next move.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/Gold_and_Silver_Market_Rally_1796479274718_WarK_1796479283031_jlDa_da094ca2-4f7e-4d31-a35b-bb1e786a6259_0u3u.png"
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html",
+   "date": "2026-12-07T10:00:15+05:30",
+   "summary": "The Chennai-based industrial manufacturer will sound out private equity investors, including ChrysCapital, Multiples and Kedaara, as it looks to strengthen its domestic position and accelerate global expansion",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/pexels-photo-15633962_1796614349521_JSLh_1796614418182_0HSm_07053d33-798e-45bc-afd1-b8072e993a52_gKiV.jpeg"
   },
   {
-   "title": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
-   "source": "Mint",
-   "category": "Markets",
-   "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html",
-   "date": "2026-12-05T20:28:24+05:30",
-   "summary": "The central bank has asked lenders to deal with borrowers sensitively and to sell pledged gold at auction only when every other option has failed.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/gold_price_1796479152247_mNRD_1796479165695_Z3XH_d2d85804-cce9-4489-818c-f588e8ce8825_7YwV.jpg"
-  },
-  {
-   "title": "Myntra expands supply chain infrastructure with FDC in Bhubaneswar",
+   "title": "Indian quant firms pay fresh graduates $200,000, beating top investment banks in talent war",
    "source": "BusinessLine",
    "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/myntra-expands-supply-chain-infrastructure-with-fdc-in-bhubaneswar/article71780977.ece",
-   "date": "2026-12-05T20:08:31+05:30",
-   "summary": "The facility strengthens local fulfilment, enables faster delivery within 200 km, and optimizes inventory with predictive demand sensing",
-   "image": "https://bl-i.thgim.com/public/incoming/by08zt/article71781343.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-07-16%20at%2020.23.36.jpeg"
+   "url": "https://www.thehindubusinessline.com/news/education/indian-quant-firms-pay-fresh-graduates-200000-beating-top-investment-banks-in-talent-war/article71785670.ece",
+   "date": "2026-12-07T09:41:55+05:30",
+   "summary": "Some students graduating next summer from the seven elite Indian Institute of Technology colleges will earn more than ₹2 crore ($215,000) a year at these companies",
+   "image": "https://bl-i.thgim.com/public/incoming/pjpm0t/article71561273.ece/alternates/LANDSCAPE_1200/IIT-M-announcesGFFG9D5K0.3.jpg.jpg"
   },
   {
-   "title": "Repo rate hike threatens ‘double whammy’ for auto industry",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/repo-rate-hike-threatens-double-whammy-for-auto-industry/article71776861.ece",
-   "date": "2026-12-05T19:45:56+05:30",
-   "summary": "The challenge for automakers will be to preserve the affordability gains that fuelled the post-GST demand recovery without compromising profitability or long-term investment plans",
-   "image": "https://bl-i.thgim.com/public/incoming/7xg05h/article71777759.ece/alternates/LANDSCAPE_1200/474730946.jpg"
-  },
-  {
-   "title": "IOC approves four projects worth ₹16,659 crore",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/ioc-approves-four-projects-worth-16659-crore/article71780810.ece",
-   "date": "2026-12-05T19:05:34+05:30",
-   "summary": "Includes ₹10,071-crore green ammonia plant in Nagapattinam in TN",
-   "image": "https://bl-i.thgim.com/public/incoming/vzn1ym/article71709577.ece/alternates/LANDSCAPE_1200/iStock-1466744855.jpg"
-  },
-  {
-   "title": "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling & Unanswered Questions",
+   "title": "Tata Motors among 5 stocks showing White Marubozu pattern",
    "source": "Economic Times",
    "category": "Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms",
-   "date": "2026-12-05T17:05:02+05:30",
-   "summary": "",
-   "image": "https://img.etimg.com/thumb/msid-136479101,width-1200,height-900,overlay-etmarkets/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions.jpg"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
+   "date": "2026-12-07T09:35:16+05:30",
+   "summary": "Five Nifty 500 stocks, including Tata Motors, Bank of India and eClerx Services, featured on StockEdge's White Marubozu bullish scanner on December 7, indicating strong buying momentum during the session.",
+   "image": "https://img.etimg.com/photo/msid-136514354,imgsize-302703.cms"
   },
   {
-   "title": "Wall Street's big money-makers: These 11 S&P 500 stocks deliver up to 759% returns in 2026",
+   "title": "Maruti Suzuki’s five cars are among India’s top 5 best-selling vehicles in November",
+   "source": "BusinessLine",
+   "category": "Companies",
+   "url": "https://www.thehindubusinessline.com/companies/maruti-suzukis-five-cars-are-among-indias-top-5-best-selling-vehicles-in-november/article71783359.ece",
+   "date": "2026-12-07T09:30:01+05:30",
+   "summary": "The company’s only sedan, Dzire has become the country’s top selling PV with around 20,900 units in November, followed by compact cars Swift and WagonR and then Ertiga and Brezza",
+   "image": "https://bl-i.thgim.com/public/incoming/ss7mro/article71785715.ece/alternates/LANDSCAPE_1200/2026-11-02T035122Z_187293995_RC2B4FA2RZJI_RTRMADP_3_INDIA-AUTO-STOCKS.JPG"
+  },
+  {
+   "title": "Ola Electric Mobility among 3 stocks that closed above VWAP",
    "source": "Economic Times",
    "category": "Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
-   "date": "2026-12-05T15:04:37+05:30",
-   "summary": "According to data from Vested Finance, 11 S&P 500 stocks have generated returns ranging from 110.66% to 759.07% in 2026.",
-   "image": "https://img.etimg.com/photo/msid-136476146,imgsize-3135838.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms",
+   "date": "2026-12-07T09:25:41+05:30",
+   "summary": "When a stock closes above its VWAP, it means its closing price is higher than its volume-weighted average traded price during the day.",
+   "image": "https://img.etimg.com/photo/msid-136514214,imgsize-341987.cms"
+  },
+  {
+   "title": "Positive Breakout: These 7 stocks close above their 200 DMA",
+   "source": "Economic Times",
+   "category": "Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-7-stocks-close-above-their-200-dma/slideshow/136514304.cms",
+   "date": "2026-12-07T09:25:19+05:30",
+   "summary": "​Seven Nifty 500 stocks, including Tata Chemicals, Tata Motors and Infosys, closed above their respective 200-day moving averages on December 4, signalling a potential positive shift in their long-term price trends.",
+   "image": "https://img.etimg.com/photo/msid-136514210,imgsize-383284.cms"
+  },
+  {
+   "title": "Adani Enterprises to raise ₹1,000 cr via NCDs, 75% of proceeds to go towards debt repayment",
+   "source": "BusinessLine",
+   "category": "Companies",
+   "url": "https://www.thehindubusinessline.com/companies/adani-enterprises-to-raise-1000-cr-via-ncds-75-of-proceeds-to-go-towards-debt-repayment/article71785704.ece",
+   "date": "2026-12-07T09:23:00+05:30",
+   "summary": "Issue opens December 9 with yields up to 9.25%; 75% of proceeds earmarked for debt repayment.",
+   "image": "https://bl-i.thgim.com/public/incoming/k4wnbi/article71750786.ece/alternates/LANDSCAPE_1200/2026-10-28T090231Z_336130509_RC2H9BA6VGL7_RTRMADP_3_ADANI-ENTR-RESULTS.JPG"
+  },
+  {
+   "title": "Gold, silver prices today, 7 December: How may US Fed rate hike affect gold, silver rates in India on MCX? Explained",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-prices-today-7-december-how-may-us-fed-rate-hike-affect-gold-silver-rates-in-india-on-mcx-explained-11796613372637.html",
+   "date": "2026-12-07T09:15:57+05:30",
+   "summary": "Gold, silver prices today, 7 December: Market is expecting a 25 bps US Fed rate hike",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/Gold_Rate_Today_Gold_Price_Today_Silver_Rate_today_1796613493024_I5Ah_1796613493126_6SmA_d1f279e0-488d-4c91-a711-18b16cc39504_oINi.png"
+  },
+  {
+   "title": "'Landing was awful': Air India flyer alleges safety lapses on Kolkata-Delhi flight; airline rejects claim — What we know",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/landing-was-awful-air-india-flyer-alleges-safety-lapses-on-kolkata-delhi-flight-airline-rejects-claim-what-we-know-11796614089548.html",
+   "date": "2026-12-07T09:11:46+05:30",
+   "summary": "In a post on X, Air India said the pilot had made all mandatory announcements, including the standard “Cabin Crew to take-off Stations” call.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/INDIA-AVIATION--0_1796614080948_1yYM_1796614086565_nhjY_1fef7afe-f592-4957-a845-a46b53462979_mdIp.JPG"
+  },
+  {
+   "title": "Clean-tech bets backfire as investors navigate AI ‘Recalibration’",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration/article71785667.ece",
+   "date": "2026-12-07T09:09:36+05:30",
+   "summary": "The S&P Global Clean Energy Transition Index trades at about 17 times forward earnings, well below its average of 21 times over the past five years",
+   "image": "https://bl-i.thgim.com/public/incoming/1jrz8g/article71745764.ece/alternates/LANDSCAPE_1200/BL22_Think_climate_invest2.jpg"
+  },
+  {
+   "title": "Bain-backed WHI Holdings likely to delay final IPO pricing announcement amid cyberattack | What we know",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/bainbacked-whi-holdings-likely-to-delay-final-ipo-pricing-announcement-amid-cyberattack-what-we-know-11796612797919.html",
+   "date": "2026-12-07T08:52:15+05:30",
+   "summary": "WHI Holdings may delay pricing its $2.38 billion Tokyo IPO as it prioritises its response to a cyberattack that exposed thousands of files containing personal data. The incident comes amid growing investor scrutiny of corporate cybersecurity and risk management.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/WHI_holdings_Cyberattacks_1796613417705_Z4t0_1796613417827_8K5O_3b5712bc-3a75-441d-ac9e-ed373d796b9a_AB2D.jpg"
+  },
+  {
+   "title": "Dow Jones Live Updates | US stocks begin 23-hour trading in new era for Wall Street",
+   "source": "Economic Times",
+   "category": "Markets",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500/liveblog/136513746.cms",
+   "date": "2026-12-07T08:46:46+05:30",
+   "summary": "Dow Jones | Nasdaq | S&P 500 Live: US stocks open for their first 23-hour session on Monday in Asia, ushering in a new era of round-the-clock trading in the world",
+   "image": "https://img.etimg.com/photo/msid-136513746,imgsize-4173490.cms"
+  },
+  {
+   "title": "Bitcoin price rebounds 7.5% to $47,000 after sharp sell-off; still down 37% in one month | Will rally continue? Target",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-price-rebounds-7-5-to-47-000-after-sharp-sell-off-still-down-37-in-one-month-will-rally-continue-target-11796611093339.html",
+   "date": "2026-12-07T08:42:42+05:30",
+   "summary": "Bitcoin rebounded 7.47% to around $47,000 on Monday after a weekend sell-off, but remained sharply lower for the week and month. Concerns that AI and quantum computing could threaten encryption weighed on crypto markets, while cybersecurity stocks gained.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/Bitcoin_Rebound_Amid_Market_Signals_1796612710098_eWjT_1796612715223_hwHO_024dc242-ef67-462d-b7cd-635a04f84c9a_ReLj.png"
+  },
+  {
+   "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+   "source": "Economic Times",
+   "category": "Markets",
+   "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/articleshow/136513124.cms",
+   "date": "2026-12-07T08:24:44+05:30",
+   "summary": "Atomberg Technologies plans to launch its initial public offering on December 11 of this year. The company has reduced the size of its fresh issue to 4.25 billion rupees from 4.5 billion rupees. It will also lower the offer-for-sale component to 71.2 million shares from 76.5 million shares. The funds raised will be allocated for brand building, research and development, and debt repayment.",
+   "image": "https://img.etimg.com/photo/msid-136513124,imgsize-112218.cms"
+  },
+  {
+   "title": "Top stocks to watch today: SpiceJet, Adani Ports, IOC, Brainbees, IEX, Vodafone Idea, and 10 others in focus on 7 Dec",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-spicejet-adani-ports-ioc-brainbees-iex-vodafone-idea-and-10-others-in-focus-on-7-dec-11796608354042.html",
+   "date": "2026-12-07T07:46:04+05:30",
+   "summary": "Sensex, Nifty are expected to open muted on Monday amid mixed global cues, after rising on Friday as banking stocks recovered from losses following the RBI’s rate hike. Key co updates include major investments and orders, while SpiceJet reported a sharply wider quarterly loss.&nbsp;",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/Top_Stocks_to_Watch_Today_dec_7_1796609117264_PTFM_1796609129018_XqS1_593d08bb-783a-4752-8a31-17208b98a619_xSzu.png"
+  },
+  {
+   "title": "5 takeaways from Nvidia CEO Jensen Huang’s closed-door interview",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/people/5-takeaways-from-nvidia-ceo-jensen-huang-s-closed-door-interview-11796605427536.html",
+   "date": "2026-12-07T06:36:43+05:30",
+   "summary": "Late on Friday, two U.S. House committees published a redacted, 253-page transcript of a closed-door interview that took place on Tuesday between Huang and lawmakers.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/NVIDIA-CEO-BOARD-0_1796605539970_7ncK_1796605563926_XXh4_e1972fac-54f8-4643-a0a1-1b7bee742b68_N3tP.JPG"
+  },
+  {
+   "title": "Trackk to enter mutual funds after raising $8 million Series A",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/trackk-to-enter-mutual-funds-after-raising-8-million-series-a-11796550789530.html",
+   "date": "2026-12-07T06:30:31+05:30",
+   "summary": "Trackk, a Gen Z-focused investing platform backed by Info Edge, has raised $8 million in a Series A round led by venture capital firm Z47 and plans to enter mutual funds next year to attract first-time investors.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/Trackk_1796565709264_h5bG_1796565715419_IfRv_95c23f18-5a2c-4b21-aba4-17c878618d34_8luC.jpg"
+  },
+  {
+   "title": "Tariff worries fail to dull US market's pull for Indian exporters",
+   "source": "Economic Times",
+   "category": "Economy",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/tariff-worries-fail-to-dull-us-markets-pull-for-indian-exporters/articleshow/136507154.cms",
+   "date": "2026-12-07T00:13:18+05:30",
+   "summary": "Indian exporters are increasingly focusing on the American market due to its potential for large volume orders. This demand is driven by the high purchasing power of US consumers and their consumption-oriented economy. Competition from countries like China and Vietnam exists, but US orders tend to be larger and more consistent. Additionally, requirements for US imports are more organized compared to fragmented…",
+   "image": "https://img.etimg.com/photo/msid-136507154,imgsize-101934.cms"
+  },
+  {
+   "title": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-posts-1843-crore-fy26-loss-auditors-flag-revival-uncertainties/article71783362.ece",
+   "date": "2026-12-06T21:39:26+05:30",
+   "summary": "Standalone Q4 loss at ₹705 crore; auditors issue disclaimer of opinion amid funding and operational concerns",
+   "image": "https://bl-i.thgim.com/public/incoming/3bnvuq/article71783387.ece/alternates/LANDSCAPE_1200/2026-12-04T113548Z_363472611_RC2X0PATVTKO_RTRMADP_3_SPICEJET-INDIA.JPG"
+  },
+  {
+   "title": "FM gets budget’s wish list from Gen Z: better-fitted schools, better teachers in schools, beyond AI skilling",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/fm-gets-budgets-wish-list-from-gen-z-better-fitted-schools-better-teachers-in-schools-beyond-ai-skilling/article71783396.ece",
+   "date": "2026-12-06T21:36:07+05:30",
+   "summary": "For the first time, Finance Minister Sitharaman held pre-budget consultation with ‘Yuva’, comprising of youth representatives from various sectors",
+   "image": "https://bl-i.thgim.com/public/todays-paper/tp-others/tp-variety/19416p/article71782109.ece/alternates/LANDSCAPE_1200/3col_top_story_GJCGT2RB7.4.jpg.jpg"
+  },
+  {
+   "title": "Ather sees global electric two-wheeler opportunity as Japan weighs transition",
+   "source": "BusinessLine",
+   "category": "Companies",
+   "url": "https://www.thehindubusinessline.com/companies/ather-sees-global-electric-two-wheeler-opportunity-as-japan-weighs-transition/article71784246.ece",
+   "date": "2026-12-06T21:12:03+05:30",
+   "summary": "Ather Energy says India’s established manufacturing ecosystem and growing domestic electric two-wheeler market could give it and other local players an advantage in this transition",
+   "image": "https://bl-i.thgim.com/public/incoming/fmzvds/article71784484.ece/alternates/LANDSCAPE_1200/IMG_ATHER__1__new_2_1_E1EAH690.jpg"
+  },
+  {
+   "title": "Formalization gathers pace as company, LLP registrations hit new highs",
+   "source": "Mint",
+   "category": "Economy",
+   "url": "https://www.livemint.com/economy/company-llp-registrations-november-2026-new-high-record-year-iran-war-11796549293339.html",
+   "date": "2026-12-06T18:08:29+05:30",
+   "summary": "Company incorporations jumped 52% in November from a year earlier to 21,166, aided by robust growth prospects and a favourable base effect, while LLP registrations rose 17.5% to 8,430, showed the latest corporate affairs ministry data. Only 13,918 new companies were registered in November 2025.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/-iStockphoto-_1690391062709_1796560455172_iPwe_b4469680-faa2-4238-b401-2e8229c8bf4e_4QSi.jpg"
+  },
+  {
+   "title": "Will soon finalise good, first tranche of India-US bilateral trade pact: Piyush Goyal",
+   "source": "Economic Times",
+   "category": "Economy",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
+   "date": "2026-12-06T17:49:07+05:30",
+   "summary": "Commerce and Industry Minister Piyush Goyal confirmed ongoing bilateral trade agreement discussions between India and the US. The talks focus on finalising a first tranche agreement reflecting strong economic ties. Additionally, India is negotiating a free trade agreement with Canada to protect farmers and other sectors. Prime Minister Narendra Modi will visit Canada soon for further discussions on these agreements.",
+   "image": "https://img.etimg.com/photo/msid-136499880,imgsize-94884.cms"
+  },
+  {
+   "title": "US Fed policy, Modi’s Canada visit, mutual fund flows: what’s in store this coming week",
+   "source": "Mint",
+   "category": "Economy",
+   "url": "https://www.livemint.com/economy/us-fed-policy-modi-s-canada-visit-mutual-fund-flows-what-s-in-store-this-coming-week-11796537300701.html",
+   "date": "2026-12-06T12:48:02+05:30",
+   "summary": "A look at the key economic developments, data releases, and market events that could shape the week ahead.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/USA-FED-INFLATION-1_1794016444694_DX8u_1794016450446_49Hz_c5faa885-d009-4e0f-a023-19e0fa3483b1_kTjf_1796541250692_9rKd_42c87653-b7f4-49ee-9a19-5d7fa97a01d0_pXnW.JPG"
+  },
+  {
+   "title": "Centre traces poverty decline policy levers ahead of budget",
+   "source": "Mint",
+   "category": "Economy",
+   "url": "https://www.livemint.com/economy/poverty-reduction-centre-seeks-impact-assessment-of-key-government-schemes-11796526191975.html",
+   "date": "2026-12-06T11:35:37+05:30",
+   "summary": "Ministries asked to quantify schemes' impact on household living standards, including access to financial services, health insurance, tap water and cooking gas",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/2-0-112601376-OPED-Poverty-4C-0_1681872978175_1796536731458_83rf_889212b1-1f8c-42cf-b57d-754db710a36f_Kj4U.jpg"
   },
   {
    "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
@@ -207,69 +270,6 @@
    "date": "2026-12-05T14:35:03+05:30",
    "summary": "Bank of Baroda Economics Research expects the RBI to raise the repo rate by another 25-50 basis points in two hikes, taking it to 6.25-6.5%, amid rising inflation risks from El Nino conditions, geopolitical uncertainty and volatile commodity prices. The forecast follows the RBI’s recent 50-basis-point hike to 6%. The report retained its FY27 GDP growth estimate at 7.4-7.5%, citing resilience in domestic economic…",
    "image": "https://img.etimg.com/photo/msid-136475546,imgsize-76916.cms"
-  },
-  {
-   "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-   "source": "Economic Times",
-   "category": "Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
-   "date": "2026-12-05T13:04:33+05:30",
-   "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
-   "image": "https://img.etimg.com/photo/msid-136474199,imgsize-32484.cms"
-  },
-  {
-   "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
-   "source": "Economic Times",
-   "category": "Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-   "date": "2026-12-05T12:57:14+05:30",
-   "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026)",
-   "image": "https://img.etimg.com/photo/msid-136474042,imgsize-30710.cms"
-  },
-  {
-   "title": "Weekly Winners! These 7 Nifty 500 stocks delivered double-digit returns of up to 24%",
-   "source": "Economic Times",
-   "category": "Markets",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
-   "date": "2026-12-05T11:37:39+05:30",
-   "summary": "According to ACE Equities data, HEG Advanced Materials led the pack with a 23.62% surge, followed by International Gemological Institute and Cyient.",
-   "image": "https://img.etimg.com/photo/msid-136472753,imgsize-42040.cms"
-  },
-  {
-   "title": "Who holds the leader? The hidden loneliness of leadership",
-   "source": "Economic Times",
-   "category": "Startups",
-   "url": "https://economictimes.indiatimes.com/small-biz/entrepreneurship/who-holds-the-leader-the-hidden-loneliness-of-leadership/articleshow/136471401.cms",
-   "date": "2026-12-05T10:38:26+05:30",
-   "summary": "One reason why leaders feel alone is that almost every relationship a leader has carries a second and often a conditional layer.",
-   "image": "https://img.etimg.com/photo/msid-136471401,imgsize-167496.cms"
-  },
-  {
-   "title": "US economy unexpectedly sheds jobs in November, but unemployment rate falls to 4%: What the latest jobs data reveal",
-   "source": "Mint",
-   "category": "Economy",
-   "url": "https://www.livemint.com/economy/us-economy-unexpectedly-sheds-jobs-in-november-but-unemployment-rate-falls-to-4-what-the-latest-jobs-data-reveal-11796394646064.html",
-   "date": "2026-12-04T20:50:26+05:30",
-   "summary": "US employers cut 6,000 jobs in November, falling short of expectations, while unemployment declined to 4%. Moderate wage growth and a shrinking labour force complicate assessments of labour-market strength, as AI investment and consumer spending help businesses avoid deeper cuts.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/AI_1796395598978_2bKO_1796395599087_G6r6_8ea82af5-d909-4b49-98ea-d4c44d3addd1_JsS3.png"
-  },
-  {
-   "title": "Pernod Ricard accuses India of breaching UK trade pact as Britain criticises Scotch tariffs",
-   "source": "Economic Times",
-   "category": "Economy",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pernod-ricard-accuses-india-of-breaching-uk-trade-pact-as-britain-criticises-scotch-tariffs/articleshow/136448579.cms",
-   "date": "2026-12-04T15:28:06+05:30",
-   "summary": "Pernod Ricard has raised concerns over tariffs imposed on bulk Scotch whisky by India, arguing this violated a trade agreement. The company claims India has seized shipments of Scotch concentrates intended for blended whiskies in the Indian market. Authorities in India have stated that these concentrates are considered raw materials subject to higher duties. British officials have also expressed their…",
-   "image": "https://img.etimg.com/photo/msid-136448579,imgsize-40736.cms"
-  },
-  {
-   "title": "Indian startups must capitalise on India's advantage in physical AI and develop indigenous robotics technologies: S Krishnan at TiEcon Delhi-NCR 2026",
-   "source": "Economic Times",
-   "category": "Startups",
-   "url": "https://economictimes.indiatimes.com/small-biz/entrepreneurship/indian-startups-must-capitalise-on-indias-advantage-in-physical-ai-and-develop-indigenous-robotics-technologies-s-krishnan-at-tiecon-delhi-ncr-2026/articleshow/136447069.cms",
-   "date": "2026-12-04T14:34:51+05:30",
-   "summary": "Under the theme Growth Engines of Tomorrow, the conference focused on DeepTech, AI, strategic technologies, enterprise transformation and access to capital.",
-   "image": "https://img.etimg.com/photo/msid-136447069,imgsize-143356.cms"
   }
  ]
 }

@@ -21,6 +21,7 @@
   "Deutsche Bank",
   "Dr. Reddy's",
   "EY",
+  "Flipkart",
   "Goldman Sachs",
   "Google",
   "HSBC",
@@ -55,6 +56,7 @@
   "Standard Chartered",
   "Sun Pharma",
   "Swiggy",
+  "Tata Steel",
   "Uber",
   "Vedanta",
   "Whirlpool"
@@ -79,7 +81,6 @@
   "Citi",
   "HDFC Life",
   "ICICI Prudential Life",
-  "Flipkart",
   "Microsoft",
   "Zomato",
   "Ola",
@@ -93,7 +94,6 @@
   "Bajaj Auto",
   "TVS Motor",
   "Reliance Industries",
-  "Tata Steel",
   "Adani Group",
   "Hindalco",
   "UltraTech Cement",
@@ -105,8 +105,8 @@
  ],
  "by_source": {
   "company": 169,
-  "adzuna": 603,
-  "jobspy": 37
+  "adzuna": 599,
+  "jobspy": 39
  },
  "errors": []
 }
