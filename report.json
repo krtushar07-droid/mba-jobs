@@ -3,6 +3,7 @@
   "Accenture",
   "Aditya Birla Capital",
   "Aditya Birla Group",
+  "Adobe",
   "Amazon",
   "American Express",
   "Asian Paints",
@@ -40,7 +41,6 @@
   "Mondelez",
   "Morgan Stanley",
   "Myntra",
-  "Oliver Wyman",
   "Oracle",
   "Paytm",
   "PepsiCo",
@@ -50,6 +50,7 @@
   "PwC",
   "Razorpay",
   "Reckitt",
+  "SAP",
   "Samsung",
   "Schneider Electric",
   "Siemens",
@@ -66,6 +67,7 @@
   "Boston Consulting Group",
   "KPMG",
   "Kearney",
+  "Oliver Wyman",
   "ZS Associates",
   "Arthur D. Little",
   "Nestle India",
@@ -87,8 +89,6 @@
   "Uber",
   "Nykaa",
   "Zepto",
-  "Adobe",
-  "SAP",
   "Salesforce",
   "Tata Motors",
   "Maruti Suzuki",
@@ -104,9 +104,9 @@
   "Bharti Airtel"
  ],
  "by_source": {
-  "company": 177,
-  "adzuna": 638,
-  "jobspy": 34
+  "company": 172,
+  "adzuna": 608,
+  "jobspy": 27
  },
  "errors": []
 }
