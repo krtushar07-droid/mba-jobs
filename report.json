@@ -26,6 +26,7 @@
   "Flipkart",
   "Goldman Sachs",
   "Google",
+  "HDFC Bank",
   "HSBC",
   "Havells",
   "Hindustan Unilever",
@@ -37,6 +38,7 @@
   "Larsen & Toubro",
   "Lupin",
   "Mahindra & Mahindra",
+  "McKinsey & Company",
   "Meesho",
   "Mondelez",
   "Morgan Stanley",
@@ -58,12 +60,10 @@
   "Sun Pharma",
   "Swiggy",
   "Tata Steel",
-  "Titan",
   "Vedanta",
   "Whirlpool"
  ],
  "missing": [
-  "McKinsey & Company",
   "Boston Consulting Group",
   "KPMG",
   "Kearney",
@@ -77,7 +77,6 @@
   "Godrej Consumer Products",
   "Britannia",
   "L'Oreal",
-  "HDFC Bank",
   "Axis Bank",
   "State Bank of India",
   "Citi",
@@ -99,13 +98,14 @@
   "Hindalco",
   "UltraTech Cement",
   "Pidilite",
+  "Titan",
   "LG Electronics",
   "Apollo Hospitals",
   "Bharti Airtel"
  ],
  "by_source": {
   "company": 172,
-  "adzuna": 608,
+  "adzuna": 607,
   "jobspy": 27
  },
  "errors": []
