@@ -3,9 +3,9 @@
   "Accenture",
   "Aditya Birla Capital",
   "Aditya Birla Group",
-  "Adobe",
   "Amazon",
   "American Express",
+  "Apollo Hospitals",
   "Asian Paints",
   "Bain & Company",
   "Bajaj Auto",
@@ -26,7 +26,6 @@
   "Flipkart",
   "Goldman Sachs",
   "Google",
-  "HDFC Bank",
   "HSBC",
   "Havells",
   "Hindustan Unilever",
@@ -43,6 +42,7 @@
   "Mondelez",
   "Morgan Stanley",
   "Myntra",
+  "Oliver Wyman",
   "Oracle",
   "Paytm",
   "PepsiCo",
@@ -60,6 +60,7 @@
   "Sun Pharma",
   "Swiggy",
   "Tata Steel",
+  "Titan",
   "Vedanta",
   "Whirlpool"
  ],
@@ -67,7 +68,6 @@
   "Boston Consulting Group",
   "KPMG",
   "Kearney",
-  "Oliver Wyman",
   "ZS Associates",
   "Arthur D. Little",
   "Nestle India",
@@ -77,6 +77,7 @@
   "Godrej Consumer Products",
   "Britannia",
   "L'Oreal",
+  "HDFC Bank",
   "Axis Bank",
   "State Bank of India",
   "Citi",
@@ -88,6 +89,7 @@
   "Uber",
   "Nykaa",
   "Zepto",
+  "Adobe",
   "Salesforce",
   "Tata Motors",
   "Maruti Suzuki",
@@ -98,15 +100,13 @@
   "Hindalco",
   "UltraTech Cement",
   "Pidilite",
-  "Titan",
   "LG Electronics",
-  "Apollo Hospitals",
   "Bharti Airtel"
  ],
  "by_source": {
   "company": 172,
-  "adzuna": 607,
-  "jobspy": 27
+  "adzuna": 578,
+  "jobspy": 33
  },
  "errors": []
 }
