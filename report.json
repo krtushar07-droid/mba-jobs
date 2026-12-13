@@ -16,6 +16,7 @@
   "CRED",
   "Cipla",
   "Cisco",
+  "Citi",
   "Coca-Cola",
   "Colgate-Palmolive",
   "Cummins",
@@ -27,7 +28,6 @@
   "Goldman Sachs",
   "Google",
   "HSBC",
-  "Havells",
   "Hindustan Unilever",
   "IBM",
   "ICICI Bank",
@@ -37,7 +37,6 @@
   "Larsen & Toubro",
   "Lupin",
   "Mahindra & Mahindra",
-  "McKinsey & Company",
   "Meesho",
   "Mondelez",
   "Morgan Stanley",
@@ -52,19 +51,18 @@
   "PwC",
   "Razorpay",
   "Reckitt",
-  "SAP",
   "Samsung",
   "Schneider Electric",
   "Siemens",
   "Standard Chartered",
   "Sun Pharma",
   "Swiggy",
-  "Tata Steel",
   "Titan",
   "Vedanta",
   "Whirlpool"
  ],
  "missing": [
+  "McKinsey & Company",
   "Boston Consulting Group",
   "KPMG",
   "Kearney",
@@ -80,7 +78,6 @@
   "HDFC Bank",
   "Axis Bank",
   "State Bank of India",
-  "Citi",
   "HDFC Life",
   "ICICI Prudential Life",
   "Microsoft",
@@ -90,23 +87,28 @@
   "Nykaa",
   "Zepto",
   "Adobe",
+  "SAP",
   "Salesforce",
   "Tata Motors",
   "Maruti Suzuki",
   "Hero MotoCorp",
   "TVS Motor",
   "Reliance Industries",
+  "Tata Steel",
   "Adani Group",
   "Hindalco",
   "UltraTech Cement",
   "Pidilite",
+  "Havells",
   "LG Electronics",
   "Bharti Airtel"
  ],
  "by_source": {
   "company": 172,
-  "adzuna": 578,
-  "jobspy": 33
+  "adzuna": 588,
+  "jobspy": 30
  },
- "errors": []
+ "errors": [
+  "adzuna failed: Marico"
+ ]
 }
