@@ -51,7 +51,6 @@
   "Razorpay",
   "Reckitt",
   "SAP",
-  "Salesforce",
   "Samsung",
   "Schneider Electric",
   "Siemens",
@@ -87,6 +86,7 @@
   "Uber",
   "Nykaa",
   "Zepto",
+  "Salesforce",
   "Tata Motors",
   "Mahindra & Mahindra",
   "Maruti Suzuki",
@@ -104,9 +104,9 @@
   "Bharti Airtel"
  ],
  "by_source": {
-  "company": 175,
-  "adzuna": 598,
-  "jobspy": 34
+  "company": 174,
+  "adzuna": 617,
+  "jobspy": 49
  },
  "errors": []
 }
