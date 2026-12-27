@@ -1,86 +1,257 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
-   "title": "Beyond tariffs: India‘s next seafood revolution starts at the pond",
+   "title": "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html",
+   "date": "2026-12-27T08:23:21+05:30",
+   "summary": "Stocks to buy this week: Stock market expert Harish Jujarey has identified four stocks to buy this week for short term. His stocks to buy tomorrow recommendations are: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/socks_to_but_this_week_short_term_1798339555995_Cj7R_1798339562103_gqen_b70fca4d-740f-4fef-aae0-a5a4433ca580_pcK2.png"
+  },
+  {
+   "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+   "date": "2026-12-27T08:11:22+05:30",
+   "summary": "RBI has approved Cred parent Dreamplug Technologies' proposal to acquire a 100% stake in NBFC Newtap Finance. The deal will expand Cred's presence in regulated financial services as lending AUM crosses ₹23,000 crore.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/Cred_RBI_1798339260231_05uJ_1798339265365_UgwY_07b2c1ab-1396-4551-987a-cff7577ff639_uTIJ.png"
+  },
+  {
+   "title": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html",
+   "date": "2026-12-27T07:18:09+05:30",
+   "summary": "Nvidia shares have fallen sharply from their October high amid concerns about AI valuations, competition and leadership controversies, despite strong results. Wall Street remains bullish, with analysts forecasting substantial upside.&nbsp;",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/nvidia_stock_outlook_1798335825326_iJxn_1798335842163_CUV7_382bd703-5127-4d3f-999f-7ea077c0cb43_TKzR.png"
+  },
+  {
+   "title": "Tata Trusts seeks amendment to suits against Tata Sons, says report: Here's what it wants now",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/tata-trusts-seeks-amendment-to-suits-against-tata-sons-says-report-heres-what-it-wants-now-11798334955320.html",
+   "date": "2026-12-27T07:07:54+05:30",
+   "summary": "The amendment to the suit has been proposed to bring on record developments of November 30, a report claimed.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/INDIA-TECH--16_1760276645095_1760276654484_1798335058671_sAYh_28e2faa7-6897-495c-af32-07446d3ca766_bFAW.JPG"
+  },
+  {
+   "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 crore AMCA fighter prototype project",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html",
+   "date": "2026-12-26T23:27:42+05:30",
+   "summary": "DRDO has asked a Bharat Forge-led consortium to form a special purpose vehicle for India's ₹15,000 crore AMCA project. The group will develop five prototypes of the country's planned fifth-generation stealth fighter.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/AMCA_Stealth_Jet_Deal_Announcement_1798307816477_GYfw_1798307816666_rcZy_f1890e38-951b-4d56-98e8-57fc5bee43e3_5GJU.png"
+  },
+  {
+   "title": "The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034?",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/the-warren-buffett-shield-is-ticking-who-guards-berkshire-and-its-400-billion-cash-pile-after-2034-11798301061587.html",
+   "date": "2026-12-26T22:31:46+05:30",
+   "summary": "Warren Buffett's children retain control of Berkshire Hathaway for now, but his 2034 donation deadline raises questions over its future.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/im-82645663_1797297675745_vMa8_1798304491935_3jhS_f2c33808-7ccb-4c76-8c31-5cfcc98643e6_2yCo.jpg"
+  },
+  {
+   "title": "₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why",
+   "source": "Mint",
+   "category": "Companies",
+   "url": "https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html",
+   "date": "2026-12-26T22:12:34+05:30",
+   "summary": "Short-staffed teams have to make hard choices about which AI risks to study first as models grow stronger. METR, too, has been stretched for months, even before Anthropic researcher Jacob Coxon’s exit pushed AI safety into the mainstream.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/US-SENATE-HOMELAND-SECURITY-SUBCOMMITTEE-HOLDS-HEA_1798302866412_22xN_1798302866577_lNKz_14118dab-8ffe-4f56-9463-e2282a14b711_XPOA.jpg"
+  },
+  {
+   "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
+   "date": "2026-12-26T21:51:29+05:30",
+   "summary": "India's forex reserves fell to $700.87 billion as a $2.1 billion decline in gold holdings outweighed gains in foreign currency assets.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/forex_1798302026451_NaV0_1798302026659_lqMy_dac814be-4c33-4281-8601-8d9f9f26fbc2_5azP.png"
+  },
+  {
+   "title": "How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster",
+   "source": "Mint",
+   "category": "Economy",
+   "url": "https://www.livemint.com/economy/how-aadhaar-upi-and-digital-platforms-are-helping-indian-businesses-cut-costs-and-serve-customers-faster-11798295202606.html",
+   "date": "2026-12-26T20:46:39+05:30",
+   "summary": "The study cautioned that expanding digital infrastructure does not necessarily lead to higher productivity, better incomes or sustained economic growth.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Untitled_design_-_2026-12-26T203059.298_1798297316434_oqVl_1798297324922_u6XF_88c2dc1e-764a-4fbf-a87b-78f88bfd75f2_pk2z.png"
+  },
+  {
+   "title": "Akshayakalpa targets ₹850 crore revenue in FY27; high-protein milk crosses ₹100-crore ARR",
+   "source": "BusinessLine",
+   "category": "Companies",
+   "url": "https://www.thehindubusinessline.com/companies/akshayakalpa-targets-850-crore-revenue-in-fy27-high-protein-milk-crosses-100-crore-arr/article71859733.ece",
+   "date": "2026-12-26T20:23:41+05:30",
+   "summary": "The company’s high-protein milk business has crossed an annualised revenue run rate (ARR) of ₹100 crore within a year of launch, generating around ₹9 crore in monthly revenue",
+   "image": "https://bl-i.thgim.com/public/incoming/pbqy11/article71859713.ece/alternates/LANDSCAPE_1200/IMG_Mr._Shashi_Kumar__CE_2_1_PMEK86PG.jpg"
+  },
+  {
+   "title": "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html",
+   "date": "2026-12-26T19:32:18+05:30",
+   "summary": "Stylam Industries will split each ₹5 share into five ₹1 shares. The record date has been revised to January 8, 2027. The stock closed at ₹3,225.70 on Thursday and has gained 206% over five years.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/stock_split_1798293634466_WSbW_1798293634603_Dekf_75dff341-1857-4835-8d27-8a7404bff84d_aCtr.png"
+  },
+  {
+   "title": "Roots Ventures-backed Tradomate secures Sebi's stockbroker licence",
+   "source": "Business Standard",
+   "category": "Companies",
+   "url": "https://www.business-standard.com/companies/news/roots-ventures-backed-tradomate-secures-sebi-s-stockbroker-licence-126122600636_1.html",
+   "date": "2026-12-26T19:31:19+05:30",
+   "summary": "Roots Venture-backed fintech startup Tradomate has received market regulator Sebi's stockbroker licence to strengthen its AI-based trading tool, the company said on Saturday. Tradomate is backed by Roots Ventures and Antler. \"Tradomate has also secured a Sebi stockbroker registration through its subsidiary, Tradomate Broking Private Limited, which allows it to enter India's stockbroking market. Until now, traders…",
+   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261226/full-126122600636.jpg"
+  },
+  {
+   "title": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
+   "source": "Mint",
+   "category": "Markets",
+   "url": "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html",
+   "date": "2026-12-26T19:28:50+05:30",
+   "summary": "Gold and silver prices face fresh volatility as investors weigh market trends, global cues and the outlook for precious metals.",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/gold_1798293089001_DM0V_1798293089195_rFww_3c0a049f-f433-44df-8cea-371b72c2f698_uLLf.png"
+  },
+  {
+   "title": "Adani Beats Tata & Reliance in 2026: What Went Right?",
+   "source": "Economic Times",
+   "category": "Markets",
+   "url": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+   "date": "2026-12-26T17:56:00+05:30",
+   "summary": "",
+   "image": "https://img.etimg.com/thumb/msid-137062071,width-1200,height-900,overlay-etmarkets/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right.jpg"
+  },
+  {
+   "title": "SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore",
+   "source": "Business Standard",
+   "category": "Companies",
+   "url": "https://www.business-standard.com/companies/news/spicejet-denies-fund-diversion-says-ajay-singh-invested-over-500-crore-126122600566_1.html",
+   "date": "2026-12-26T17:53:27+05:30",
+   "summary": "SpiceJet said promoter Ajay Singh has sold personal assets and pledged shares to support the carrier's revival, even as the airline works to secure fresh investment, clear dues, and restore operations",
+   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261226/full-126122600566.jpg"
+  },
+  {
+   "title": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline",
    "source": "BusinessLine",
    "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/beyond-tariffs-indias-next-seafood-revolution-starts-at-the-pond/article71856663.ece",
-   "date": "2026-12-26T08:50:55+05:30",
-   "summary": "The India–US trade agreement reopens the world‘s largest seafood market. Whether India wins it will be decided not in Washington, but in two lakh shrimp ponds along our coast — and by the startups building the systems behind them",
-   "image": "https://bl-i.thgim.com/public/incoming/pi9qv4/article71858350.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UC4578HAE_R1546507168_2_fbe1339a-186d-4370-aafe-3c0f0282269e.jpg"
+   "url": "https://www.thehindubusinessline.com/economy/logistics/spicejet-denies-fund-diversion-allegations-says-efforts-underway-to-revive-airline/article71859024.ece",
+   "date": "2026-12-26T17:48:12+05:30",
+   "summary": "The statement comes amid media reports citing a letter purportedly written by employees alleging financial irregularities at the cash-strapped airline",
+   "image": "https://bl-i.thgim.com/public/incoming/c4e69l/article71859058.ece/alternates/LANDSCAPE_1200/SpiceJet-reduceGQ9G6PACV.4.jpg.jpg"
   },
   {
-   "title": "Toyota Sets 2027 Production Target at 10 Million Cars",
-   "source": "Mint",
+   "title": "Ambuja Cements gets GST orders involving ₹102 cr in tax & penalty, plans to file appeal",
+   "source": "BusinessLine",
    "category": "Companies",
-   "url": "https://www.livemint.com/companies/toyota-sets-2027-production-target-at-10-million-cars-11798255154733.html",
-   "date": "2026-12-26T08:49:14+05:30",
-   "summary": "Toyota Motor Corp. is targeting global output of 10 million cars next year, capitalizing on growing demand for hybrid and electric vehicles in North America and China as popularity wanes for traditional gasoline-powered cars.",
-   "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/company_3_1733465099406_1733465108677.png"
+   "url": "https://www.thehindubusinessline.com/companies/ambuja-cements-gets-gst-orders-involving-102-cr-in-tax-penalty-plans-to-file-appeal/article71858848.ece",
+   "date": "2026-12-26T16:18:40+05:30",
+   "summary": "The company received an order from Punjab’s Assistant Commissioner of State Tax (Audit) demanding ₹68.85 crore tax, ₹6.88 crore penalty, and ₹21.23 crore interest",
+   "image": "https://bl-i.thgim.com/public/incoming/ygxm3n/article71858903.ece/alternates/LANDSCAPE_1200/IMG_Ambuja-Cements-to-ac_2_1_I6D.jpg"
   },
   {
-   "title": "US Markets: Could slowing down AI make Anthropic billions? Why its 2027 safety bet could be a major business opportunity",
-   "source": "Mint",
-   "category": "Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-could-slowing-down-ai-make-anthropic-billions-why-its-2027-safety-bet-could-be-a-major-business-opportunity-11798251440932.html",
-   "date": "2026-12-26T08:41:16+05:30",
-   "summary": "Anthropic is testing safeguards to slow AI self-improvement as researchers warn that increasingly capable systems could emerge by 2027.&nbsp;",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/ai_1798253411471_mzHD_1798253411690_CTYj_4e116b97-c1ee-43ca-b498-dd576741a16b_eZfM.png"
+   "title": "EU trade pact opens doors for Indian exporters, but tough standards pose challenge",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/eu-trade-pact-opens-doors-for-indian-exporters-but-tough-standards-pose-challenge/article71858902.ece",
+   "date": "2026-12-26T16:18:19+05:30",
+   "summary": "Exporters must remain focused on meeting strict residue limits, traceability requirements and chemical safety norms, says industry body TPCI",
+   "image": "https://bl-i.thgim.com/public/incoming/ka3oma/article71829634.ece/alternates/LANDSCAPE_1200/20261217041L.jpg"
   },
   {
-   "title": "US-China trade truce lifts emerging market stocks",
+   "title": "Wheat sowing falls 7.6% so far, raising output concerns",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/wheat-sowing-falls-76-so-far-raising-output-concerns/article71858895.ece",
+   "date": "2026-12-26T16:12:43+05:30",
+   "summary": "Lower acreage, combined with the risk of reduced yields from an El Nino weather pattern, could cut production",
+   "image": "https://bl-i.thgim.com/public/todays-paper/tp-agri-biz-and-commodity/srp6fv/article71801573.ece/alternates/LANDSCAPE_1200/Govt%E2%80%99s-wheat-auGC9GTPHCH.5.jpg.jpg"
+  },
+  {
+   "title": "India-EU FTA: Beyond tariff cuts, what the deal unlocks for Indian businesses",
+   "source": "Economic Times",
+   "category": "Economy",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-fta-tariff-cuts-services-digital-trade-intellectual-property-customs-msmes-carbon-border-tax/articleshow/137059730.cms",
+   "date": "2026-12-26T16:05:15+05:30",
+   "summary": "The India–EU FTA is best known for its tariff cuts. Its quieter provisions on services, digital trade, intellectual property and customs may prove just as valuable.",
+   "image": "https://img.etimg.com/photo/msid-137059730,imgsize-361916.cms"
+  },
+  {
+   "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
    "source": "Economic Times",
    "category": "Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
-   "date": "2026-12-26T08:38:11+05:30",
-   "summary": "Stocks and currencies rose after US and Chinese officials agreed to extend their trade truce by six months, easing concerns over global commerce and lifting demand for riskier assets in emerging markets. MSCI’s developing-market equity index gained 0.9%, and Taiwan’s stocks advanced 2%. US technology gains countered worries over tighter chip-export limits, as SK Hynix planned a $10 billion AI and semiconductor fund.",
-   "image": "https://img.etimg.com/photo/msid-137052406,imgsize-139024.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
+   "date": "2026-12-26T15:30:42+05:30",
+   "summary": "Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra’s lower-duty MML category pressured mass IMFL brands, it said, adding that Telangana’s payment delays highlighted working capital risks.",
+   "image": "https://img.etimg.com/photo/msid-137059104,imgsize-260289.cms"
   },
   {
-   "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+   "title": "Grasim Industries plans to raise up to ₹1,380 crore from ADB via NCD issue",
+   "source": "Business Standard",
+   "category": "Companies",
+   "url": "https://www.business-standard.com/companies/news/grasim-industries-plans-to-raise-up-to-1-380-crore-from-adb-via-ncd-issue-126122600317_1.html",
+   "date": "2026-12-26T15:16:16+05:30",
+   "summary": "Aditya Birla Group firm Grasim Industries is planning to raise up to Rs 1,380 crore by issuing non-convertible debentures (NCDs) to the multilateral funding agency Asian Development Bank (ADB). The Finance Committee of the Board of Directors of the company at its meeting held on Friday \"considered and approved the proposed issuance of fully paid, unsecured, unlisted, unrated, redeemable, non-convertible debentures…",
+   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261226/full-126122600317.jpg"
+  },
+  {
+   "title": "India's fiscal deficit seen narrowing to 4-4.1% in FY28, debt ratio to fall",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/indias-fiscal-deficit-seen-narrowing-to-4-41-in-fy28-debt-ratio-to-fall/article71858399.ece",
+   "date": "2026-12-26T15:12:14+05:30",
+   "summary": "EY said in its report that the government would need to maintain a balance between expenditure priorities, public investment and debt reduction while continuing its medium-term fiscal consolidation efforts",
+   "image": "https://bl-i.thgim.com/public/incoming/aodopk/article71858771.ece/alternates/LANDSCAPE_1200/BL31_Think_rupee.jpg"
+  },
+  {
+   "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
    "source": "Economic Times",
    "category": "Markets",
-   "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
-   "date": "2026-12-26T08:29:32+05:30",
-   "summary": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&P 500 targets tied to earnings, valuations and AI returns. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios across…",
-   "image": "https://img.etimg.com/photo/msid-137052309,imgsize-167348.cms"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+   "date": "2026-12-26T15:07:44+05:30",
+   "summary": "Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. The index closed near its weekly low, while India VIX fell 5.45 percent to 12.66 despite market weakness. Analysts identify resistance at 25,750–26,000 and support around 25,000, with a break below that level risking further declines.",
+   "image": "https://img.etimg.com/photo/msid-137056695,imgsize-172442.cms"
   },
   {
-   "title": "Bombay HC crackdown on 100 entities selling fake Purplle cosmetics on Amazon, Flipkart, Meesho — what's the case?",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/news/bombay-hc-crackdown-on-100-entities-selling-fake-purplle-cosmetics-on-amazon-flipkart-meesho-whats-the-case-11798251516789.html",
-   "date": "2026-12-26T08:13:55+05:30",
-   "summary": "To stop ‘whack-a-mole’ anti-evasive re-listing, the high court restrained 100 named sellers and John Doe defendants from infringing Manash Lifestyle’s trademarks and copyrights.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Bombay_HC_1798252097569_Tbne_1798252097732_ePYg_811151dc-b236-4d1f-a184-3bcaf40decb0_6gwu.jpg"
+   "title": "GMR Hyd Intl Airport crosses 100-destination milestone",
+   "source": "BusinessLine",
+   "category": "Economy",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/gmr-hyd-intl-airport-crosses-100-destination-milestone/article71858689.ece",
+   "date": "2026-12-26T14:59:17+05:30",
+   "summary": "GMR Hyderabad Airport reaches 102 destinations across 19 countries, adding Tashkent, Solapur, Jewar, Phuket, Malé, Bangkok, and new partners flyadeal and Centrum Air",
+   "image": "https://bl-i.thgim.com/public/incoming/wbdkpm/article71858752.ece/alternates/LANDSCAPE_1200/IMG_hy11GMR_Hyd_Intl_Air_2_1_0A92QIH8.jpg"
   },
   {
-   "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
-   "source": "Mint",
+   "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+   "source": "Economic Times",
    "category": "Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
-   "date": "2026-12-26T07:29:53+05:30",
-   "summary": "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. .",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/broadcom_1798250094383_P34X_1798250109993_etyY_7f81f4ec-1827-4d03-93ac-42b36e019889_hK03.png"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+   "date": "2026-12-26T14:26:56+05:30",
+   "summary": "Are you searching for stocks with the highest dividend yield? Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth.",
+   "image": "https://img.etimg.com/photo/msid-137057866,imgsize-30710.cms"
   },
   {
-   "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-   "source": "Mint",
+   "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
+   "source": "Economic Times",
    "category": "Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
-   "date": "2026-12-26T06:30:19+05:30",
-   "summary": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Which_AI_stock_1798186472236_OLe8_1798186472417_RLiR_8de420ce-7e0d-410f-ad5a-d2e40d89d93b_w86p.png"
+   "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms",
+   "date": "2026-12-26T14:13:23+05:30",
+   "summary": "The rally in defence stocks comes amid a sharp rise in domestic production and exports.",
+   "image": "https://img.etimg.com/photo/msid-137057630,imgsize-77812.cms"
   },
   {
-   "title": "The near 94,000-crore cushion to India's FPI sell-off",
-   "source": "Mint",
-   "category": "Markets",
-   "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
-   "date": "2026-12-26T06:00:19+05:30",
-   "summary": "While FPIs sold a net ₹2 trillion worth of shares on stock exchanges through 24 December, they invested ₹93,882 crore through the primary market and other routes",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Q4_results_earning_today_April_21_Tata_Indraprasta_1745202511548_1798200721525_Sx8C_4e968174-cb4e-4fb8-ac56-0457d370aa0e_qnON.jpg"
+   "title": "India-US trade deal: What India held on to",
+   "source": "Economic Times",
+   "category": "Economy",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
+   "date": "2026-12-26T10:33:13+05:30",
+   "summary": "India’s interim trade deal with the US is presented as a way to expand market access for exporters while keeping sensitive areas such as agriculture, data localisation and energy policy protected. It also argues that the $500 billion purchase figure is an intention rather than a binding commitment, while tariff concessions could support labour-intensive exports, investment and supply-chain diversification.",
+   "image": "https://img.etimg.com/photo/msid-137053854,imgsize-419536.cms"
   },
   {
    "title": "Govt policy, push by India's drone makers can't break chokehold of Chinese components",
@@ -92,15 +263,6 @@
    "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/pexels-photo_1798205833953_Crtq_1798205834059_en4A_da805d89-645d-4c60-b28f-67c5669ed847_M7nH.jpeg"
   },
   {
-   "title": "Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup’s collapse?",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html",
-   "date": "2026-12-26T00:11:44+05:30",
-   "summary": "Bengaluru-based electric cab startup Shoffr shut down services in Bengaluru and Delhi in December after a cash crunch, failed fundraising and a shareholder dispute. Co-founder Vikas Bardia cited Karnataka’s EV road-tax change as a financial trigger.&nbsp;",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Untitled_Design_1798224041652_rZIW_1798224045166_MrjY_42a8a93a-ebb8-46f6-8475-2d17b943498e_m9kq.png"
-  },
-  {
    "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
    "source": "Business Standard",
    "category": "Markets",
@@ -108,168 +270,6 @@
    "date": "2026-12-25T22:23:12+05:30",
    "summary": "EQT-backed Straive has filed for a ₹3,000 crore IPO entirely through an offer for sale, while Vertis Infrastructure Trust plans to raise funds through an offer for sale of up to 21.48 crore units.",
    "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500821.jpg"
-  },
-  {
-   "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
-   "source": "Business Standard",
-   "category": "Markets",
-   "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
-   "date": "2026-12-25T22:18:48+05:30",
-   "summary": "Carlyle-backed Quest Global has filed for a ₹10,766 crore IPO, comprising a fresh issue and an offer for sale by founders and existing investors.",
-   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500815.jpg"
-  },
-  {
-   "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
-   "source": "Business Standard",
-   "category": "Markets",
-   "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
-   "date": "2026-12-25T22:12:58+05:30",
-   "summary": "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle.",
-   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500497.jpg"
-  },
-  {
-   "title": "DRDO asks Bharat Forge-led consortium to form SPV for ₹15,000 cr AMCA prototype deal",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15000-cr-amca-prototype-deal/article71856587.ece",
-   "date": "2026-12-25T21:58:33+05:30",
-   "summary": "The first prototype of AMCA is expected to come out of the factory within 24 months of the contract signing",
-   "image": "https://bl-i.thgim.com/public/incoming/bbqir9/article71856656.ece/alternates/LANDSCAPE_1200/PTI02_11_2025_000288B.jpg"
-  },
-  {
-   "title": "India will become world's 3rd-largest economy by 2028, $5 trillion by 2027: NSA Ajit Doval at Jamia convocation",
-   "source": "Mint",
-   "category": "Economy",
-   "url": "https://www.livemint.com/economy/india-will-become-worlds-3rd-largest-economy-by-2028-5-trillion-by-2027-nsa-ajit-doval-at-jamia-convocation-11798214237600.html",
-   "date": "2026-12-25T21:47:32+05:30",
-   "summary": "NSA Ajit Doval said India could become a $5 trillion economy by 2027 and the world’s third-largest economy by 2028. At Jamia Millia Islamia’s convocation, he urged students to use education not only for careers but also to serve society and the nation.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Untitled_Design_1798214348140_xnr9_1798214351417_An86_f1e009fc-179e-47d7-9a2d-35f1020d7c29_vn9b.png"
-  },
-  {
-   "title": "Why is UAE's ‘Spy Sheikh’ giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/news/why-is-uae-spy-sheikh-giving-up-49-per-cent-stake-in-trumps-proposed-crypto-bank-heres-what-changed-11798213902914.html",
-   "date": "2026-12-25T21:39:09+05:30",
-   "summary": "UAE's 'Spy Sheikh' exits Trump's crypto venture, giving up a 49% stake in the proposed crypto bank. Here's why the $500 million deal is being unwound.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/im-56940857_1740634541566_1798214800255_YDya_6d878162-c67b-4e88-8852-6527e4b52114_p52v.jpg"
-  },
-  {
-   "title": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
-   "source": "Mint",
-   "category": "Markets",
-   "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html",
-   "date": "2026-12-25T21:39:02+05:30",
-   "summary": "RR Kabel shares have fallen nearly 39% in three months amid copper-price volatility and dealer destocking. Choice Institutional Equities expects near-term growth pressure but says margin and FMEG guidance remain intact.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/RR_Kabel_1798214892846_mhPU_1798214893012_6p8y_7764d813-aae9-4c3e-8dcc-5eb330dc9b00_FyRx.png"
-  },
-  {
-   "title": "New e-commerce rules from January 1, 2027: Online platforms face tighter checks on misleading ads and discounts",
-   "source": "Mint",
-   "category": "Companies",
-   "url": "https://www.livemint.com/companies/news/new-e-commerce-rules-from-january-1-2027-online-platforms-face-tighter-checks-on-misleading-ads-and-discounts-11798208867104.html",
-   "date": "2026-12-25T21:27:33+05:30",
-   "summary": "The government has also stepped up its focus on dark patterns, which involve deceptive or manipulative online design practices that can influence consumer decisions without their knowledge.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/New_ECommerce_Rules_1798213059868_7w2D_1798213063502_SVVz_e57d4bb2-138c-48e4-9981-b66b31bfa472_MLjj.jpg"
-  },
-  {
-   "title": "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/policy/gujarat-launches-maiden-cgd-policy-targets-lpg-free-housing-societies/article71856926.ece",
-   "date": "2026-12-25T21:21:21+05:30",
-   "summary": "The policy rests on four pillars—households, transport, trade and industry, and infrastructure—to boost natural gas use across residential, commercial, and industrial sectors",
-   "image": "https://bl-i.thgim.com/public/incoming/gm1v1k/article71857135.ece/alternates/LANDSCAPE_1200/PMUY-LPG-refillGSBGVE0AK.3.jpg.jpg"
-  },
-  {
-   "title": "AAI asks crisis-hit SpiceJet to vacate office space at various airports",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/economy/logistics/aai-asks-crisis-hit-spicejet-to-vacate-office-space-at-various-airports/article71857070.ece",
-   "date": "2026-12-25T21:13:37+05:30",
-   "summary": "The vacate directive applies only to some AAI-operated airports, not to PPP airports like Delhi and Mumbai",
-   "image": "https://bl-i.thgim.com/public/incoming/l5nvl/article71857111.ece/alternates/LANDSCAPE_1200/Parliamentary-pG17GVH10O.4.jpg.jpg"
-  },
-  {
-   "title": "Naidu inaugurates Red Balloon Aerospace’s Near-Space projects",
-   "source": "BusinessLine",
-   "category": "Economy",
-   "url": "https://www.thehindubusinessline.com/news/science/ap-cm-naidu-inaugurates-red-balloon-aerospaces-near-space-projects/article71856682.ece",
-   "date": "2026-12-25T20:48:08+05:30",
-   "summary": "The two projects are designed to provide various services from the near-space region at an altitude of about 20 kilometres above the Earth",
-   "image": "https://bl-i.thgim.com/public/incoming/r6dxgb/article71856730.ece/alternates/LANDSCAPE_1200/Move-beyond-engGV4GVM0B2.3.jpg.jpg"
-  },
-  {
-   "title": "Tata Trusts seeks amendment to suits against Tata Sons",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/tata-trusts-seeks-amendment-to-suits-against-tata-sons/article71856725.ece",
-   "date": "2026-12-25T20:40:17+05:30",
-   "summary": "Tata Trusts had sought a restraint on board approvals in case of split vote between trust-nominated directors",
-   "image": "https://bl-i.thgim.com/public/incoming/5azixc/article71856763.ece/alternates/LANDSCAPE_1200/2026-08-13T083733Z_1662734801_RC2CIAAZINJR_RTRMADP_3_TATA-SONS-CHAIRMAN-TATA-TRUSTS.JPG"
-  },
-  {
-   "title": "From ‘Work From Hospital’ to paid sabbaticals, India Inc rewrites workplace rules in 2026",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/from-work-from-hospital-to-paid-sabbaticals-india-inc-rewrites-workplace-rules-in-2026/article71856688.ece",
-   "date": "2026-12-25T20:36:11+05:30",
-   "summary": "More than 500 Indian organisations surveyed in WTW’s Benefits Trends Survey said they planned to significantly increase flexibility and choice in employee benefits over the following one to two years",
-   "image": "https://bl-i.thgim.com/public/incoming/h18c3e/article71856718.ece/alternates/LANDSCAPE_1200/IMG_iStock-2157387196_2_1_4QGTT18B.jpg"
-  },
-  {
-   "title": "TN clears 17 projects worth ₹97,060 crore; Parandur airport shelved: Inside CM Vijay's big push to create 40k jobs",
-   "source": "Mint",
-   "category": "Economy",
-   "url": "https://www.livemint.com/economy/tn-cabinet-clears-17-industrial-projects-worth-rs-97-060-cr-aims-to-create-40k-jobs-parandur-airport-expansion-cancell-11798205398086.html",
-   "date": "2026-12-25T20:04:06+05:30",
-   "summary": "The state government said the new investments would strengthen Tamil Nadu's industrial ecosystem, attract multinational companies and create employment opportunities, particularly in economically backward districts.",
-   "image": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/josephvijay_1798205688889_VQrt_1798205689028_q94g_f1ebc5e5-58db-45f9-9a8a-587a25dc143d_4MqG.jpg"
-  },
-  {
-   "title": "AI could be the smartphone of new era, says Anand Mahindra",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/info-tech/ai-could-be-the-smartphone-of-new-era-says-anand-mahindra/article71856181.ece",
-   "date": "2026-12-25T19:04:42+05:30",
-   "summary": "The tech industry isn’t disappearing but being challenged to reinvent itself, Mahindra said.",
-   "image": "https://bl-i.thgim.com/public/incoming/kz8t4n/article71856594.ece/alternates/LANDSCAPE_1200/AI-an-acceleratG0MFCL3JD.3.jpg.jpg"
-  },
-  {
-   "title": "DPDP: The real game begins post-May 2027, says IDfy COO",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/info-tech/dpdp-the-real-game-begins-post-may-2027-says-idfy-coo/article71856353.ece",
-   "date": "2026-12-25T18:09:46+05:30",
-   "summary": "Speaking on the path to compliance, Gomes notes that over 100 organisations are already implementing Privy, IDfy’s privacy platform",
-   "image": "https://bl-i.thgim.com/public/incoming/fg8tza/article71856397.ece/alternates/LANDSCAPE_1200/Malcolm%20Gomes%20COO%20IDfy%20and%20Head%20of%20DPDP%20product%20Privy%20by%20IDfy.jpg"
-  },
-  {
-   "title": "Skyroot to build ₹400 crore Tirupati campus to scale up rocket production",
-   "source": "Business Standard",
-   "category": "Companies",
-   "url": "https://www.business-standard.com/companies/news/skyroot-to-build-400-crore-tirupati-campus-to-scale-up-rocket-production-126122500560_1.html",
-   "date": "2026-12-25T18:06:54+05:30",
-   "summary": "The 294.67-acre Xpanse campus will help Skyroot scale up production of its Vikram series to 40 rockets a year across its campuses and develop reusable launch vehicles",
-   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500560.jpg"
-  },
-  {
-   "title": "Govt extends full-capacity mandate for Tata Power's Mundra plant till May",
-   "source": "Business Standard",
-   "category": "Companies",
-   "url": "https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html",
-   "date": "2026-12-25T17:58:53+05:30",
-   "summary": "The Ministry of Power has extended the validity of Section 11 directions for Tata Power's 4,150 MW Mundra thermal power plant by five months amid rising electricity demand",
-   "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500551.jpg"
-  },
-  {
-   "title": "Dr Reddy's CEO Erez Israeli resigns; to step down on March 31, 2027",
-   "source": "BusinessLine",
-   "category": "Companies",
-   "url": "https://www.thehindubusinessline.com/companies/dr-reddys-ceo-erez-israeli-resigns-to-step-down-on-march-31-2027/article71856378.ece",
-   "date": "2026-12-25T17:54:53+05:30",
-   "summary": "Until a successor is appointed, Co-Chairman and Managing Director G V Prasad will oversee the company's leadership during the transition period",
-   "image": "https://bl-i.thgim.com/public/incoming/6b2y2k/article71856380.ece/alternates/LANDSCAPE_1200/Dr-Reddys-net-GBLG9NB8K.6.jpg.jpg"
   }
  ]
 }
