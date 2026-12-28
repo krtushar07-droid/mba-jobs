@@ -13,8 +13,8 @@
   "Boston Consulting Group",
   "CRED",
   "Cisco",
-  "Citi",
   "Coca-Cola",
+  "Colgate-Palmolive",
   "Cummins",
   "Deloitte",
   "Deutsche Bank",
@@ -36,13 +36,16 @@
   "Mondelez",
   "Morgan Stanley",
   "Myntra",
+  "Oliver Wyman",
   "Paytm",
   "PepsiCo",
   "Philips",
   "PhonePe",
+  "Procter & Gamble",
   "PwC",
   "Razorpay",
   "Reckitt",
+  "SAP",
   "Samsung",
   "Schneider Electric",
   "Siemens",
@@ -55,14 +58,11 @@
  "missing": [
   "McKinsey & Company",
   "Kearney",
-  "Oliver Wyman",
   "ZS Associates",
   "Arthur D. Little",
   "Hindustan Unilever",
-  "Procter & Gamble",
   "Nestle India",
   "ITC",
-  "Colgate-Palmolive",
   "Dabur",
   "Marico",
   "Godrej Consumer Products",
@@ -70,6 +70,7 @@
   "L'Oreal",
   "HDFC Bank",
   "Axis Bank",
+  "Citi",
   "Bajaj Finance",
   "HDFC Life",
   "ICICI Prudential Life",
@@ -82,7 +83,6 @@
   "Zepto",
   "Adobe",
   "Oracle",
-  "SAP",
   "Salesforce",
   "Tata Motors",
   "Hero MotoCorp",
@@ -104,14 +104,9 @@
   "Bharti Airtel"
  ],
  "by_source": {
-  "company": 180,
-  "adzuna": 518,
-  "jobspy": 16
+  "company": 179,
+  "adzuna": 556,
+  "jobspy": 17
  },
- "errors": [
-  "adzuna failed: Procter & Gamble",
-  "adzuna failed: Nestle India",
-  "adzuna failed: ITC",
-  "adzuna failed: Colgate-Palmolive"
- ]
+ "errors": []
 }
