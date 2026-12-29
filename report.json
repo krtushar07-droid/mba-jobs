@@ -21,7 +21,7 @@
   "Dr. Reddy's",
   "EY",
   "Goldman Sachs",
-  "Google",
+  "HDFC Life",
   "HSBC",
   "IBM",
   "ICICI Bank",
@@ -36,7 +36,7 @@
   "Mondelez",
   "Morgan Stanley",
   "Myntra",
-  "Oliver Wyman",
+  "Oracle",
   "Paytm",
   "PepsiCo",
   "Philips",
@@ -58,6 +58,7 @@
  "missing": [
   "McKinsey & Company",
   "Kearney",
+  "Oliver Wyman",
   "ZS Associates",
   "Arthur D. Little",
   "Hindustan Unilever",
@@ -72,9 +73,9 @@
   "Axis Bank",
   "Citi",
   "Bajaj Finance",
-  "HDFC Life",
   "ICICI Prudential Life",
   "Flipkart",
+  "Google",
   "Microsoft",
   "Zomato",
   "Ola",
@@ -82,7 +83,6 @@
   "Nykaa",
   "Zepto",
   "Adobe",
-  "Oracle",
   "Salesforce",
   "Tata Motors",
   "Hero MotoCorp",
@@ -104,8 +104,8 @@
   "Bharti Airtel"
  ],
  "by_source": {
-  "company": 179,
-  "adzuna": 556,
+  "company": 180,
+  "adzuna": 541,
   "jobspy": 17
  },
  "errors": []
